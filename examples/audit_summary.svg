@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310">
+  <rect width="720" height="310" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="30" y="42" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2328">
+    Linux Security Audit Summary
+  </text>
+  <text x="30" y="66" font-family="Arial, sans-serif" font-size="13" fill="#57606a">
+    Host: KirilltimeLinuxA   |   Date: 2026-12-26 13:35:35 MSK
+  </text>
+
+  <rect x="550" y="22" width="140" height="58" rx="8" fill="#2ea043"/>
+  <text x="620" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">
+    SECURITY SCORE
+  </text>
+  <text x="620" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">
+    89 / 100
+  </text>
+
+  <text x="30" y="112" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#24292f">
+    Распределение статусов проверок (всего: 11)
+  </text>
+  <rect x="30" y="125" width="660" height="26" rx="4" fill="#eaeef2"/>
+  <rect x="30.00" y="125" width="420.00" height="26" fill="#2ea043"/><rect x="450.00" y="125" width="120.00" height="26" fill="#d29922"/><rect x="570.00" y="125" width="120.00" height="26" fill="#58a6ff"/>
+
+  <text x="30" y="174" font-family="Arial, sans-serif" font-size="12" fill="#2ea043" font-weight="bold">OK: 7</text>
+  <text x="110" y="174" font-family="Arial, sans-serif" font-size="12" fill="#9a6700" font-weight="bold">WARN: 2</text>
+  <text x="210" y="174" font-family="Arial, sans-serif" font-size="12" fill="#cf222e" font-weight="bold">FAIL: 0</text>
+  <text x="305" y="174" font-family="Arial, sans-serif" font-size="12" fill="#0969da" font-weight="bold">INFO: 2</text>
+
+  <line x1="30" y1="186" x2="690" y2="186" stroke="#d8dee4" stroke-width="1"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="205" font-size="13" fill="#24292f">Файловая система</text><text x="230" y="205" font-size="13" fill="#57606a">OK: 6  |  WARN: 1  |  FAIL: 0</text><text x="30" y="229" font-size="13" fill="#24292f">Сеть</text><text x="230" y="229" font-size="13" fill="#57606a">OK: 1  |  WARN: 1  |  FAIL: 0</text><text x="30" y="253" font-size="13" fill="#24292f">SSH и доступ</text><text x="230" y="253" font-size="13" fill="#57606a">OK: 0  |  WARN: 0  |  FAIL: 0</text><text x="30" y="277" font-size="13" fill="#24292f">Система</text><text x="230" y="277" font-size="13" fill="#57606a">OK: 0  |  WARN: 0  |  FAIL: 0</text>
+  </g>
+</svg>

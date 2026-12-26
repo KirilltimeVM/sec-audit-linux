@@ -1,0 +1,84 @@
+{
+  "host": "KirilltimeLinuxA",
+  "timestamp": "2026-12-26 13:35:35 MSK",
+  "score": 89,
+  "checks": [
+    {
+      "category": "Файловая система",
+      "name": "Права домашнего каталога",
+      "status": "OK",
+      "details": "Права на /home/kirilltime безопасны (0o755)",
+      "recommendation": ""
+    },
+    {
+      "category": "Файловая система",
+      "name": "Права на каталог ~/.ssh",
+      "status": "OK",
+      "details": "Права на /home/kirilltime/.ssh корректны (0o700)",
+      "recommendation": ""
+    },
+    {
+      "category": "Файловая система",
+      "name": "Права на приватные SSH-ключи",
+      "status": "OK",
+      "details": "Проверено ключей: 4, у всех права не шире 600",
+      "recommendation": ""
+    },
+    {
+      "category": "Файловая система",
+      "name": "Права на /etc/passwd",
+      "status": "OK",
+      "details": "Права корректны (0o644)",
+      "recommendation": ""
+    },
+    {
+      "category": "Файловая система",
+      "name": "Права на /etc/group",
+      "status": "OK",
+      "details": "Права корректны (0o644)",
+      "recommendation": ""
+    },
+    {
+      "category": "Файловая система",
+      "name": "Права на /etc/shadow",
+      "status": "OK",
+      "details": "Права корректны (0o640)",
+      "recommendation": ""
+    },
+    {
+      "category": "Файловая система",
+      "name": "Поиск файлов с правами o+w (777) в ~",
+      "status": "WARN",
+      "details": "Найдено файлов: 1 (/home/kirilltime/.xinitrc)",
+      "recommendation": "Снимите право записи для остальных: chmod o-w <файл>"
+    },
+    {
+      "category": "Сеть",
+      "name": "Открытые TCP-порты (LISTEN)",
+      "status": "OK",
+      "details": "Внешних прослушиваемых портов нет; локальных (loopback): 0",
+      "recommendation": ""
+    },
+    {
+      "category": "Сеть",
+      "name": "Межсетевой экран (Firewall)",
+      "status": "WARN",
+      "details": "Активные службы ufw / firewalld / nftables не обнаружены (или недоступны без root)",
+      "recommendation": "Проверьте статус фаервола (sudo ufw status) и включите фильтрацию при необходимости"
+    },
+    {
+      "category": "SSH и доступ",
+      "name": "Конфигурация SSH-сервера",
+      "status": "INFO",
+      "details": "Нет прав чтения /etc/ssh/sshd_config: [Errno 13] Permission denied: '/etc/ssh/sshd_config'. Для полной проверки запустите с sudo.",
+      "recommendation": ""
+    },
+    {
+      "category": "Система",
+      "name": "Версия ОС и ядра",
+      "status": "INFO",
+      "details": "Linux-6.19.6-zen1-x86_64-x86_64-11th_Gen_Intel-R-_Core-TM-_i5-11400H_@_2.70GHz-with-glibc2.42",
+      "recommendation": ""
+    }
+  ]
+}
